@@ -20,9 +20,9 @@ My core belief is that technology is one of the most powerful tools we have for 
 ## 📊 Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-53%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-54%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-6%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-6%20hrs%2028%20mins-blue?style=flat)
 
 📅 **I'm Most Productive on Tuesday** 
 
@@ -41,30 +41,30 @@ Sunday                   45 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   2 hrs 44 mins       ███████████████░░░░░░░░░░   60.92 % 
-Other                    1 hr 42 mins        █████████░░░░░░░░░░░░░░░░   37.81 % 
-CSV                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+Python                   2 hrs 23 mins       ███████████████░░░░░░░░░░   58.06 % 
+Other                    1 hr 42 mins        ██████████░░░░░░░░░░░░░░░   41.43 % 
+CSV                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 7 mins (69.43%)
+⏱ AI Coding Time: 2 hrs 23 mins (58.13%)
 
-✍️ 0 lines written by AI, 36,196 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 94,052 lines written by hand (0.0% AI-written)
 
-🔤 66,721 Input Tokens, 4,171 Output Tokens
+🔤 41,515 Input Tokens, 1,470 Output Tokens
 
-💵 $0.02 Estimated AI Cost This Week
+💵 $0.01 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 20 AI Prompts
+🧠 4 AI Sessions, 19 AI Prompts
 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 336 characters per prompt
+📝 Concise Prompter — average 348 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
