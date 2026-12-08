@@ -27,13 +27,13 @@ My core belief is that technology is one of the most powerful tools we have for 
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   32 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
-Tuesday                  134 commits         ███████░░░░░░░░░░░░░░░░░░   27.86 % 
-Wednesday                127 commits         ███████░░░░░░░░░░░░░░░░░░   26.40 % 
-Thursday                 94 commits          █████░░░░░░░░░░░░░░░░░░░░   19.54 % 
-Friday                   7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
-Saturday                 42 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
-Sunday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
+Monday                   34 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
+Tuesday                  134 commits         ███████░░░░░░░░░░░░░░░░░░   27.74 % 
+Wednesday                127 commits         ███████░░░░░░░░░░░░░░░░░░   26.29 % 
+Thursday                 94 commits          █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+Friday                   7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
+Saturday                 42 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
+Sunday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
 ```
 
 
@@ -41,31 +41,32 @@ Sunday                   45 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   2 hrs 26 mins       █████████████████████░░░░   85.98 % 
-Other                    18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
-CSV                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
+Other                    2 hrs 29 mins       ████████████████░░░░░░░░░   62.44 % 
+Python                   1 hr 22 mins        █████████░░░░░░░░░░░░░░░░   34.46 % 
+CSV                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 6 mins (38.99%)
+⏱ AI Coding Time: 3 hrs 16 mins (82.14%)
 
-✍️ 0 lines written by AI, 95,308 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 22,219 lines written by hand (0.0% AI-written)
 
-🔤 186,213 Input Tokens, 2,718 Output Tokens
+🔤 436,043 Input Tokens, 194,307 Output Tokens
 
-💵 $0.08 Estimated AI Cost This Week
+💵 $0.87 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 27 AI Prompts
+🧠 8 AI Sessions, 61 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 371 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 259 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
