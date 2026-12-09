@@ -20,9 +20,9 @@ My core belief is that technology is one of the most powerful tools we have for 
 ## 📊 Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-56%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-56%20hrs%2015%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-7%20hrs%2028%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-8%20hrs%204%20mins-blue?style=flat)
 
 📅 **I'm Most Productive on Tuesday** 
 
@@ -41,31 +41,31 @@ Sunday                   45 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 29 mins       ████████████████░░░░░░░░░   62.44 % 
-Python                   1 hr 22 mins        █████████░░░░░░░░░░░░░░░░   34.46 % 
-CSV                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
-JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+Other                    1 hr 24 mins        ████████████░░░░░░░░░░░░░   48.26 % 
+Python                   1 hr 22 mins        ████████████░░░░░░░░░░░░░   47.46 % 
+CSV                      4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 16 mins (82.14%)
+⏱ AI Coding Time: 2 hrs 11 mins (75.4%)
 
 ✍️ 0 lines written by AI, 22,219 lines written by hand (0.0% AI-written)
 
-🔤 436,043 Input Tokens, 194,307 Output Tokens
+🔤 431,179 Input Tokens, 194,192 Output Tokens
 
-💵 $0.87 Estimated AI Cost This Week
+💵 $0.86 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 61 AI Prompts
+🧠 6 AI Sessions, 45 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 259 characters per prompt
+📝 Concise Prompter — average 322 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
