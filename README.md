@@ -41,17 +41,17 @@ Sunday                   45 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   2 hrs 34 mins       █████████████████░░░░░░░░   69.10 % 
-Other                    1 hr 5 mins         ███████░░░░░░░░░░░░░░░░░░   29.46 % 
-JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+Python                   2 hrs 35 mins       █████████████████░░░░░░░░   69.37 % 
+Other                    1 hr 5 mins         ███████░░░░░░░░░░░░░░░░░░   29.21 % 
+JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 10 mins (31.76%)
+⏱ AI Coding Time: 1 hr 10 mins (31.49%)
 
-✍️ 0 lines written by AI, 230 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 202 lines written by hand (0.0% AI-written)
 
 🔤 263,759 Input Tokens, 41,069 Output Tokens
 
