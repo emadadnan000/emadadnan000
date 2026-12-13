@@ -20,7 +20,7 @@ My core belief is that technology is one of the most powerful tools we have for 
 ## 📊 Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-58%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-60%20hrs%2052%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-8%20hrs%204%20mins-blue?style=flat)
 
@@ -41,30 +41,30 @@ Sunday                   45 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   2 hrs 35 mins       █████████████████░░░░░░░░   69.37 % 
-Other                    1 hr 5 mins         ███████░░░░░░░░░░░░░░░░░░   29.21 % 
-JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Python                   4 hrs 44 mins       ██████████████████████░░░   89.44 % 
+Other                    30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 % 
+JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 10 mins (31.49%)
+⏱ AI Coding Time: 35 mins (11.16%)
 
-✍️ 0 lines written by AI, 202 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 354 lines written by hand (0.0% AI-written)
 
 🔤 263,759 Input Tokens, 41,069 Output Tokens
 
 💵 $0.70 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 19 AI Prompts
+🧠 1 AI Sessions, 5 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 243 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📝 Concise Prompter — average 102 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
