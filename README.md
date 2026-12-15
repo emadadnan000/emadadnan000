@@ -41,31 +41,13 @@ Sunday                   45 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   4 hrs 44 mins       ██████████████████████░░░   89.44 % 
-Other                    30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 % 
-JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Python                   4 hrs 36 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 mins (11.16%)
-
-✍️ 0 lines written by AI, 354 lines written by hand (0.0% AI-written)
-
-🔤 263,759 Input Tokens, 41,069 Output Tokens
-
-💵 $0.70 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 5 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 102 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
